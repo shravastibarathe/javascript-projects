@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clock App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h1>Clock App</h1>
+
+    <div class="menu">
+        <button onclick="showSection('clock')">Clock</button>
+        <button onclick="showSection('stopwatch')">Stopwatch</button>
+        <button onclick="showSection('world')">World Clock</button>
+    </div>
+
+    <div id="clock" class="section">
+        <h2>Current Time</h2>
+        <div id="time">00:00:00</div>
+    </div>
+
+    <div id="stopwatch" class="section" style="display:none;">
+        <h2>Stopwatch</h2>
+        <div id="sw">00:00:00</div>
+
+        <button onclick="startSW()">Start</button>
+        <button onclick="stopSW()">Stop</button>
+        <button onclick="resetSW()">Reset</button>
+    </div>
+
+    <div id="world" class="section" style="display:none;">
+        <h2>World Clock</h2>
+
+        <p>🇮🇳 India: <span id="india"></span></p>
+        <p>🇬🇧 London: <span id="london"></span></p>
+        <p>🇺🇸 New York: <span id="newyork"></span></p>
+        <p>🇯🇵 Tokyo: <span id="tokyo"></span></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
